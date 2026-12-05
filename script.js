@@ -53,9 +53,28 @@ document.querySelector('.calc-button')
 
         const userDate = document.querySelector('.js-input').value;
 
+        if(!validateInput(userDate)){
+            return;
+        }
+
         const age = calculateAge(userDate);
 
         displayAge(age);
     });
 
-    
+function validateInput(userDate) {
+    if (!userDate) {
+        alert('Please enter your birthday.');
+        return false;
+    }
+
+    const birthDate = new Date(userDate);
+    const today = new Date();
+
+    if (birthDate > today) {
+        alert('Input Not Valid!')
+        return false
+    }
+
+    return true
+}
