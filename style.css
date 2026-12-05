@@ -1,0 +1,71 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: rgb(71, 97, 181);
+    margin: 12rem 0 0 8rem;
+}
+
+body h1{
+    color: white;
+    font-size: 4rem;
+    margin-bottom: 3rem;
+}
+
+.yellow{
+    color: rgb(251, 251, 147);
+    display: block;
+}
+
+.form{
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 2rem;
+    width: 30%;
+    border-radius: 1rem;
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.form input{
+    padding: 1rem;
+    border-radius: 1rem;
+    border: none;
+    outline: none;
+    width: 70%;
+}
+
+.form button{
+    padding: 1rem;
+    border-radius: 1rem;
+    border: none;
+    outline: none;
+    width: 30%;
+    background-color: rgb(251, 251, 147);
+    cursor: pointer;
+}
+
+.result p {
+    color: white;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+
+.result p span{
+    display: inline-block;
+}
+
+
+@media (max-width: 768px) {
+    body {
+        margin: 5rem 0 0 1rem;
+    }
+
+    .form{
+        width: 95%;
+    }
+}
